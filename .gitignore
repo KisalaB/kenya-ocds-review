@@ -1,0 +1,7 @@
+# data (downloaded at runtime) and generated outputs
+*.jsonl.gz
+*.png
+__pycache__/
+*.pyc
+.idea/
+.venv/
