@@ -18,6 +18,13 @@ Prepared as a work sample by **Brian Kisala**.
 - Data-quality gaps: **58%** of processes carry no award data, and **48%** record a tender
   start date that falls after its end date.
 
+## Charts
+![Awards by procurement method, Kenya 2024](images/chart1_method.png)
+
+![Awarded value by month, Kenya 2024](images/chart2_month.png)
+
+![Top 10 suppliers by awarded value, Kenya 2024](images/chart3_suppliers.png)
+
 ## Run it
 ```bash
 pip install -r requirements.txt

@@ -1,6 +1,7 @@
 # data (downloaded at runtime) and generated outputs
 *.jsonl.gz
 *.png
+!images/*.png
 __pycache__/
 *.pyc
 .idea/
